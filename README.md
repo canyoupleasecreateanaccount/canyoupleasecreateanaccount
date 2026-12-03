@@ -17,8 +17,7 @@ I am a Python developer and the founder of **[Stay-Tuned](https://stay-tuned.io/
 ### 🚀 Key Projects
 * **[SolveMe Solution](https://www.solveme-solutions.online/)** – Our site. 
 * **[Stay-Tuned](https://stay-tuned.io/)** – Founder of the platform. 
-* **[RippleDiff](https://github.com/canyoupleasecreateanaccount/RippleDiff)** – Interactive behavioral diff for Python pull requests. Compares two Git commits and shows what the change actually does: who calls the changed code, where its values flow, and which inputs now produce a different result, branch or exception. Never runs the analyzed code, no LLM, one offline HTML report. Rust core, `pip install ripplediff`.
-  [![PyPI](https://img.shields.io/pypi/v/ripplediff)](https://pypi.org/project/ripplediff/) [![Downloads](https://static.pepy.tech/badge/ripplediff)](https://pepy.tech/project/ripplediff)
+* **[RippleDiff](https://github.com/canyoupleasecreateanaccount/RippleDiff)** – Interactive behavioral diff for Python pull requests. Compares two Git commits and shows what the change actually does: who calls the changed code, where its values flow, and which inputs now produce a different result, branch or exception. Never runs the analyzed code, no LLM, one offline HTML report.
 * **[fin-pocket](https://github.com/canyoupleasecreateanaccount/fin-pocket)** – A lightweight Python library for technical analysis and automated chart pattern recognition.
 * **[pycamel](https://github.com/canyoupleasecreateanaccount/pycamel)** – An automation framework for comprehensive API service coverage, designed to work seamlessly with pytest.
   
